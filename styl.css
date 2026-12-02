@@ -1,0 +1,32 @@
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    background: #28351b;
+    padding: 5px 0;
+}
+
+.bottom-nav button {
+    width: 22%;
+    height: 130px;
+    border: none;
+    border-radius: 30px;
+    background: #46532e;
+    color: #eee9d5;
+    font-size: 18px;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.bottom-nav button span {
+    font-size: 35px;
+}
+
