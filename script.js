@@ -1,8 +1,18 @@
-function visSide(side) {
-    const innhold = document.getElementById("innhold");
+async function visSide(side) {
+    const innhold = document.getElementById("ramme");
 
     if (side === "planlegg") {
-        innhold.innerHTML = "<h1>Planlegg tur</h1>";
+            
+    // const kart = L.map("kart").setView([61.636,8.312], 13);
+    // L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    //     attribution:"openstreetmap"
+    // }).addTo(kart);
+    // L.marker([61.636, 8.312]).addTo(kart).bindPopup("Galdhøpiggen");
+
+        //   innhold.innerHTML = "<h1>Logg tur</h1>";
+        // const response = await fetch("planleggtur.html");
+        //  innhold.innerHTML = await response.text();
+        ramme.src = "planleggtur.html"
     }
 
     else if (side === "logg") {
