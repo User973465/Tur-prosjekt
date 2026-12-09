@@ -106,3 +106,17 @@ body {
      height:100%;
      border:none;
  }
+
+img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.tur-utf {
+    width: 800px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+}
