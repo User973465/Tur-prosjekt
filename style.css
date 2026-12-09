@@ -39,7 +39,7 @@ img{
     height:auto;
 }
 
-#innhold
+/* #innhold
 {
     width:100%;
     height:100%;
@@ -50,7 +50,7 @@ img{
     width:100%;
     height:100%;
     border:none
-}
+} */
 
 /* body { 
     font-family: sans-serif; 
@@ -81,3 +81,28 @@ footer {
     color: #68776d; 
     font-size: 12px; 
 }
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+ #innhold
+ {
+     width:100%;
+    flex: 1;
+    min-height: 0;
+ }
+ 
+ #ramme
+ {
+    display: block;
+     width:100%;
+     height:100%;
+     border:none;
+ }
